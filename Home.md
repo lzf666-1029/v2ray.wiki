@@ -1,3 +1,5 @@
+最好选择：ubuntu-22.04-x86_64
+
 一键搭设ss和v2ray：
 
 先更新：apt update
